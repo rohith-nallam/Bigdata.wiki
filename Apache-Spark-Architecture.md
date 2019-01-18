@@ -1,11 +1,12 @@
 # **Explaining about Spark Architecture**
 
-It is based on two main abstactions:
+It is based on two main abstractions:
 > Resilient Distributed Dataset (RDD)
 > Directed Acyclic Graph (DAG)
 
 
-![Spark Architecture](https://drive.google.com/file/d/1_p2iNMDrZCzXbXu6Q2k40aofAZLjJLsM/view?usp=sharing)
+[Spark Architecture](https://drive.google.com/file/d/1_p2iNMDrZCzXbXu6Q2k40aofAZLjJLsM/view?usp=sharing)
+
 ### What is RDD ?
 
 RDDs are the building blocks of any Spark application. RDDs Stands for:
