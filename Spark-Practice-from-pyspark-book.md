@@ -1,6 +1,6 @@
 Functions learnt
 
-* Map - For each iterble element it applies the function provided in the Map
+* Map - For each iterable element it applies the function provided in the Map
 * sortBy - sorts the elements as per the keyfunc
 * takeOrdered - It take two parameters num of values you need to store and function you wanna apply 
 
