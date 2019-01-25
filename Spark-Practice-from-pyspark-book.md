@@ -1,4 +1,4 @@
-Functions learnt
+Functions learned
 
 * Map - For each iterable element it applies the function provided in the Map
 * sortBy - sorts the elements as per the keyfunc
