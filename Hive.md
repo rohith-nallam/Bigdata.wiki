@@ -1,0 +1,27 @@
+
+Interview questions
+* [HIVE](#hive)
+## hive
+1. What is the difference between UDF,UADF,UDTF?  
+[Answer](https://www.linkedin.com/pulse/hive-functions-udfudaf-udtf-examples-gaurav-singh/)
+2. Whas the Differnce between Sort by ,order by, cluster by, distribute by?  
+[Answer](https://www.youtube.com/watch?v=7U-bjIlWUO8)  
+3. Can you explain me about Hive map side join?  
+4. Explain about partitioning in Hive and when do we use it?  
+5. Explain about bucketing in Hive and when do we use it?  
+6. How do you run Hive jobs in real time?  
+7. How do you load a json file or xml into Hive?  
+8. How do you load fixed width delimited files into Hive?  
+9. What is multi insert in Hive?  
+10. How do you perform updates and deletes in Hive?  
+11. How do you perform incremental Loads in Hive?  
+12. How do you implement SCD type 2 in Hive?  
+13. What is percentile in Hive?  
+14. What is the Function to calculate median in Hive?  
+15. What is the difference between external and internal table in Hive?  
+16. Can you explain me about an Hive job you developed from start to end?  
+17. Do you know what are the virtual columns in Hive?  
+18. Do you know the concept of vectorization in Hive?  
+19. How do we set number of reducers while loading into Hive tables?  
+20. Which version of Hive you are using?  
+21. What does Rank function do in Hive?
