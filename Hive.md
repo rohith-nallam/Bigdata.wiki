@@ -15,9 +15,8 @@ Interview questions
 9. What is multi insert in Hive?  
 10. How do you perform updates and deletes in Hive?  
 11. How do you perform incremental Loads in Hive?  
-
 12. How do you implement SCD type 2 in Hive?  
-13. What is percentile in Hive?  
+13. What is percentile function in Hive?  
 14. What is the Function to calculate median in Hive?  
 15. What is the difference between external and internal table in Hive?  
 16. Can you explain me about an Hive job you developed from start to end?  
