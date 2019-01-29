@@ -15,6 +15,7 @@ Interview questions
 9. What is multi insert in Hive?  
 10. How do you perform updates and deletes in Hive?  
 11. How do you perform incremental Loads in Hive?  
+
 12. How do you implement SCD type 2 in Hive?  
 13. What is percentile in Hive?  
 14. What is the Function to calculate median in Hive?  
@@ -24,4 +25,5 @@ Interview questions
 18. Do you know the concept of vectorization in Hive?  
 19. How do we set number of reducers while loading into Hive tables?  
 20. Which version of Hive you are using?  
-21. What does Rank function do in Hive?
+21. What does Rank function do in Hive?  
+22. What is SerDe in Hive?
