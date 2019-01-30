@@ -25,4 +25,5 @@ Interview questions
 19. How do we set number of reducers while loading into Hive tables?  
 20. Which version of Hive you are using?  
 21. What does Rank function do in Hive?  
-22. What is SerDe in Hive?
+22. What is SerDe in Hive?  
+23. What is SMB Join?
