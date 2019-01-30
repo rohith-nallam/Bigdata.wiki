@@ -26,4 +26,5 @@ Interview questions
 20. Which version of Hive you are using?  
 21. What does Rank function do in Hive?  
 22. What is SerDe in Hive?  
-23. What is SMB Join?
+23. What is SMB Join?  
+24. Which one is faster distinct or group by in Hive?  
