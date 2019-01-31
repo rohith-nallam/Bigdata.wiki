@@ -1,6 +1,7 @@
 
 Interview questions
 * [HIVE](#hive)
+* [SPARK](#spark)
 ## hive
 1. What is the difference between UDF,UADF,UDTF?  
 [Answer](https://www.linkedin.com/pulse/hive-functions-udfudaf-udtf-examples-gaurav-singh/)
@@ -28,3 +29,6 @@ Interview questions
 22. What is SerDe in Hive?  
 23. What is SMB Join?  
 24. Which one is faster distinct or group by in Hive?  
+
+##spark
+1. What is the difference between mapreduce and spark?  
