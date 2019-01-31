@@ -35,6 +35,8 @@ Interview questions
 > Apache Spark processes data in-memory while Hadoop MapReduce persists back to the disk after a map or reduce action, so Spark should outperform Hadoop MapReduce.  
 > Spark provides different types of languages and easy to write.  
 > Spark evaulates lazily which helps in better performance.  
-> Spark provides caching and persistence.
-
+> Spark provides caching and persistence.  
+2. What is difference between takeOrdered and sortByKey?  
+[Itversity Video](https://www.youtube.com/watch?v=KguYQvjnlG4)
+> we have to use takeordered over sortbykey
  
