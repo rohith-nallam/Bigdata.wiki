@@ -28,5 +28,22 @@ An RDD is created in Spark context, it can be distributed across various nodes a
 
 [Source](https://www.edureka.co/blog/spark-architecture/)
 
+What is RDD?  
+
+> It is an immutable distributed collection of objects. Each dataset in RDD is divided into logical partitions, which may be computed on different nodes of the cluster.  
+> RDD is a fault-tolerant collection of elements that can be operated on in parallel.  
+> There are two ways to create RDDs − parallelizing an existing collection in your driver program, or referencing a dataset in an external storage system, such as a shared file system, HDFS, HBase, or any data source offering a Hadoop Input Format.
+> Itertaive and Intercative operations can be performed faster than mapreduce.
+
+**Spark execution**
+
+What happens we execute spark-submit?  
+1. Conversion of transformations and actions into logical DAG(lineage) by the driver program  
+2. Conversion of logical DAD to physical plan and creation of stages  
+3. Based on partitions divide them stages into small execution tasks  
+4. The spark context talks to cluster manager and manager allocate resources(worker nodes)  
+5. In case of failure of an executor worker node  worker nodes talks to driver program and rebuilds RDD  
+
+
 
 
