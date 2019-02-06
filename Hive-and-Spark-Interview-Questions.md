@@ -43,5 +43,10 @@ Interview questions
 > Return an RDD created by coalescing all elements within each partition into a list.
 `>>> rdd = sc.parallelize([1, 2, 3, 4], 2)`
 `>>> sorted(rdd.glom().collect())`
-`[[1, 2], [3, 4]]`
+`[[1, 2], [3, 4]]`  
+4. What is the difference between running a job in Cluster mode vs Client mode?  
+https://stackoverflow.com/questions/37027732/apache-spark-differences-between-client-and-cluster-deploy-modes
+5. What is dynamic resource allocation in Spark?  
+> we have to turn on the external shuffle service to enable dynamic resource allocation
+
  
