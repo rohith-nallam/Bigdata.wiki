@@ -38,5 +38,10 @@ Interview questions
 > Spark provides caching and persistence.  
 2. What is difference between takeOrdered and sortByKey?  
 [Itversity Video](https://www.youtube.com/watch?v=KguYQvjnlG4)
-> we have to use takeordered over sortbykey
+> we have to use takeordered over sortbykey  
+3. What does glom function do in Spark?  
+> Return an RDD created by coalescing all elements within each partition into a list.
+`>>> rdd = sc.parallelize([1, 2, 3, 4], 2)`
+`>>> sorted(rdd.glom().collect())`
+`[[1, 2], [3, 4]]`
  
