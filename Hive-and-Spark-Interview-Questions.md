@@ -30,7 +30,7 @@ Interview questions
 23. What is SMB Join?  
 24. Which one is faster distinct or group by in Hive?  
 
-## ``spark
+## spark
 1. What is the difference between mapreduce and spark? 
 > Apache Spark processes data in-memory while Hadoop MapReduce persists back to the disk after a map or reduce action, so Spark should outperform Hadoop MapReduce.  
 > Spark provides different types of languages and easy to write.  
