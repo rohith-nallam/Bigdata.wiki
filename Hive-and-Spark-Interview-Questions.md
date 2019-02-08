@@ -29,6 +29,7 @@ Interview questions
 22. What is SerDe in Hive?  
 23. What is SMB Join?  
 24. Which one is faster distinct or group by in Hive?  
+25. How can you decide on number of buckets in Hive?
 
 ## spark
 1. What is the difference between mapreduce and spark? 
