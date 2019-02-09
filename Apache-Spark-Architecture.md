@@ -44,6 +44,18 @@ What happens we execute spark-submit?
 4. The spark context talks to cluster manager and manager allocate resources(worker nodes)  
 5. In case of failure of an executor worker node  worker nodes talks to driver program and rebuilds RDD  
 
+What is the key difference Map and flapMap ?
+It applies to each element of RDD and it returns the result as new RDD. In the Map, the operation developer can define his own custom business logic. The same logic will be applied to all the elements of RDD.
+Spark flatMap function expresses a one-to-many transformation. It transforms each element to 0 or more elements.
+
+What is the difference between reduce and reduceByKey operation in spark?
+reduce is an action where reduceByKey is a transformation
+
+reduce must pull the entire dataset down into a single location because it is reducing to one final value. reduceByKey on the other hand is one value for each key. And since this action can be run on each machine locally first then it can remain an RDD and have further transformations done on its dataset.
+
+val distFile = sc.textFile("data.txt")
+distFile.map(s => s.length).reduce((a, b) => a + b)
+
 
 
 
