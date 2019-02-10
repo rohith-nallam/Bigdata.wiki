@@ -28,8 +28,21 @@ Interview questions
 21. What does Rank function do in Hive?  
 22. What is SerDe in Hive?  
 23. What is SMB Join?  
+A. When we have tables which are sorted and bucketed Sort merge Bucketed join 
+to enable SMB join we have to follow below criteria
+* All tables should be bucketed  
+* The numbers of buckets should be divisible by another table  
+* The bucketed column and join column should be same  
+* enable below properties
 24. Which one is faster distinct or group by in Hive?  
 25. How can you decide on number of buckets in Hive?
+26. What is map Join?  
+* when we use mapjoin hint or automap join property before launching the original MapReduce job Hadoop serializes the small hash table which will get distributed cache of mappers thereby easily available  for join  
+* we can't use right outer join and full outer join for map joins 
+27. How to do insert update delete in Hive?  
+* We have to enable properties in hive-site.xml or use the properties for Hive session
+* We have to do bucket the table and the file format should be ORC
+*  
 
 ## spark
 1. What is the difference between mapreduce and spark? 
@@ -37,7 +50,7 @@ Interview questions
 > Spark provides different types of languages and easy to write.  
 > Spark evaulates lazily which helps in better performance.  
 > Spark provides caching and persistence.  
-2. What is difference between takeOrdered and sortByKey?  
+2. What is the difference between takeOrdered and sortByKey?  
 [Itversity Video](https://www.youtube.com/watch?v=KguYQvjnlG4)
 > we have to use takeordered over sortbykey  
 3. What does glom function do in Spark?  
