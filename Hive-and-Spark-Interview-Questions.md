@@ -45,7 +45,7 @@ to enable SMB join we have to follow below criteria
 *  
 
 ## spark
-1. What is the difference between mapreduce and spark? 
+1. What is the difference between MapReduce and spark? 
 > Apache Spark processes data in-memory while Hadoop MapReduce persists back to the disk after a map or reduce action, so Spark should outperform Hadoop MapReduce.  
 > Spark provides different types of languages and easy to write.  
 > Spark evaulates lazily which helps in better performance.  
@@ -62,5 +62,13 @@ to enable SMB join we have to follow below criteria
 https://stackoverflow.com/questions/37027732/apache-spark-differences-between-client-and-cluster-deploy-modes
 5. What is dynamic resource allocation in Spark?  
 > we have to turn on the external shuffle service to enable dynamic resource allocation
-
+6. What is the difference between Transformation and Action and what are the types of transformations?
+> Spark Transformation is a function that produces new RDD from the existing RDDs. It takes RDD as input and produces one or more RDD as output. Each time it creates new RDD when we apply any transformation. Thus, the so input RDDs, cannot be changed since RDD are immutable in nature.
+Two different Types of transformations Narrow and Wide
+Narrow Transformation means all the elements that are required to compute the records in single partition live in the single partition of parent RDD
+Examples: map, filter, flat map, union, sample
+In Wide transformation, all the elements that are required to compute the records in the single partition may live in many partitions of parent RDD. The partition may live in many partitions of parent RDD
+Examples: ReduceByKey, Join, Coalsece, repartition
+Actions are Spark RDD operations that give non-RDD values. The values of action are stored to drivers or to the external storage system. It brings laziness of RDD into motion.
+Examples: collect,countByValue, fold, reduce, foreach
  
