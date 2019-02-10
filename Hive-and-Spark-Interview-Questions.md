@@ -136,10 +136,11 @@ and uses patern matching
 
 
 12. What is the difference between stage and task?  
+> Once we have an execution plan spark will divide the job into stages and they are formed based on chunks of processing in a parallel manner without shuffling and tasks distributed on individual nodes on the cluster
 13. What is DAG?  
 14. What is RDD lineage?  
 15. What is accumulator?  
-16. What is menat by broadcast variable?  
+16. What is meant by broadcast variable?   
 
 
 
