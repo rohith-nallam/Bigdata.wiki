@@ -63,12 +63,90 @@ https://stackoverflow.com/questions/37027732/apache-spark-differences-between-cl
 5. What is dynamic resource allocation in Spark?  
 > we have to turn on the external shuffle service to enable dynamic resource allocation
 6. What is the difference between Transformation and Action and what are the types of transformations?
-> Spark Transformation is a function that produces new RDD from the existing RDDs. It takes RDD as input and produces one or more RDD as output. Each time it creates new RDD when we apply any transformation. Thus, the so input RDDs, cannot be changed since RDD are immutable in nature.
-Two different Types of transformations Narrow and Wide
-Narrow Transformation means all the elements that are required to compute the records in single partition live in the single partition of parent RDD
-Examples: map, filter, flat map, union, sample
-In Wide transformation, all the elements that are required to compute the records in the single partition may live in many partitions of parent RDD. The partition may live in many partitions of parent RDD
-Examples: ReduceByKey, Join, Coalsece, repartition
-Actions are Spark RDD operations that give non-RDD values. The values of action are stored to drivers or to the external storage system. It brings laziness of RDD into motion.
-Examples: collect,countByValue, fold, reduce, foreach
+> Spark Transformation is a function that produces new RDD from the existing RDDs. It takes RDD as input and produces one or more RDD as output. Each time it creates new RDD when we apply any transformation. Thus, the so input RDDs, cannot be changed since RDD are immutable in nature.  
+Two different Types of transformations Narrow and Wide  
+Narrow Transformation means all the elements that are required to compute the records in single partition live in the single partition of parent RDD  
+Examples: map, filter, flat map, union, sample  
+In Wide transformation, all the elements that are required to compute the records in the single partition may live in many partitions of parent RDD. The partition may live in many partitions of parent RDD  
+Examples: ReduceByKey, Join, Coalesce, repartition  
+Actions are Spark RDD operations that give non-RDD values. The values of action are stored to drivers or to the external storage system. It brings laziness of RDD into motion.  
+Examples: collect,countByValue, fold, reduce, for each  
+7. What is the difference between repartition and coalesce?  
+
+Suppose large dataset and we filter the data set and we want to decrease partitions we use coalesce
+if we want to decrease or increase we use repartition
+coalesce doesn't do network shuffles whereas repartition performs extensive network shuffles and takes long time to run
+coalesce creates unequal sized partitions whereas repartition performs equal sized partitions
+
+8. What is difference between RDD, Dataframe and Dataset?  
+> RDD Typesafe  
+> Developer has to take of optimizations  
+> Not as good as datasets in performance  
+> Not memory efficient  
+> Data frame  
+> Not Type safe
+> Auto optimization using Catalyst optimizer  
+> perform not as good as datasets  
+> Not memory efficient  
+
+> serialization is not memory efficient in Dataframe and RDD    
+> we cannot use .map,.filter other RDD functions on Dataset  
+> so spark came up with Datasets  
+
+> Datasets uses off head memory which are called direct buffers to store records and uses encoders instead of spark serialization .It is more memory efficient than datasets
+
+9. When to select between Dataframe and Dataset?  
+> we can think Dataframe as immutable and collection of generic objects and they are not type safe when you say type safe if you use a column in dataframe which doesn't exit in the df we see the error only at run time  
+
+> Datasets are strongly typed which means you will get an error duirng compile time if the column selected not in the dataset  
+> When to use Dataset?  
+> if you wanna use the functional programming constructs we have to use dataset  
+> want to use catalyst and tungsten effivent code generation we have to go for Datasets
+> When to use dataframe?  
+> You use python and R  
+> Don't need typesafety and most of operations will be defined using spark SQL  
+10. How do you query about the tables in spark or hive?
+> we should use spark catalog to query the tables
+11. What is Catalyst Optimizer?  
+> catalyst optimizer is the core of sparkSQL module  
+uses advanced features of scala pattern matching and quasi quotes etc  
+it is written scala funcatioanl programming language  
+In oracle db if we have a table which has millions of rows when we trying to extract small data we have to apply filter or aggregation on db side intead of job exec side which saves disk/network io  
+Catalyst library is based TreeNode datastructure and Catalyst framework converts the spark code  and tree is known as abstract source tree  
+Rules :Four phases in query execution  
+1. Analyzing query Rule based Optimization
+uses catalog table and do the mappings and get the dataypes and validate them.Use unique ID to each attribute and use it for accessing  
+2. Logical optimization Rule based Optimization
+constant folding - compilation technique to do to operation for all the rows
+
+predicate pushdown - predicate means where clause in SQL query  , filter in dataframe API, pass the predicate direct to the datasource 
+project prunning: select only required columns
+Physical operators: Dataframe finally converted into RDD
+hence all the actual operators of RDD needs to be defined
+
+3. Physical planning Cost Based Optimization
+
+Takes the optimized logical plan and use develop many physical plans and based on it decides which is the best plan  
+4. Converting into byte code  
+
+uses quasi quotes to perform the operation and do the operation efficiently 
+
+The tree is scala object which is immutable 
+and uses patern matching
+
+
+12. What is the difference between stage and task?  
+13. What is DAG?  
+14. What is RDD lineage?  
+15. What is accumulator?  
+16. What is menat by broadcast variable?  
+
+
+
+
+
+
+
+
+
  
