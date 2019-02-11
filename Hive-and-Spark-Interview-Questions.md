@@ -137,6 +137,7 @@ and uses patern matching
 12. What is the difference between stage and task?  
 > Once we have an execution plan spark will divide the job into stages and they are formed based on chunks of processing in a parallel manner without shuffling and tasks distributed on individual nodes on the cluster
 13. What is DAG?  
+In Spark, a DAG (Directed Acyclic Graph) of consecutive computation stages is formed. In this way, we optimize the execution plan, e.g. to minimize shuffling data around.
 14. What is RDD lineage?  
 15. What is accumulator?  
 Python
@@ -144,7 +145,7 @@ An accumulator is created from an initial value v by calling SparkContext.accumu
 If they are being updated within an operation on an RDD, their value is only updated once that RDD is computed as part of an action.
 
 16. What is meant by a broadcast variable?   
-explicitly creating broadcast variables are only beneficial when tasks across multiple stages need the same data or when caching the data in deserialized form is important.  
+explicitly creating broadcast variables are only beneficial when tasks across multiple stages need the same data or when caching the data in the deserialized form is important.  
 The variable broadCastDictionary will be sent to each node only once. The value can be accessed by calling the method .value() on broadcast variables.  
 
 
