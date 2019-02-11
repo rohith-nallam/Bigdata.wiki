@@ -7,7 +7,7 @@ Interview questions
 [Answer](https://www.linkedin.com/pulse/hive-functions-udfudaf-udtf-examples-gaurav-singh/)
 2. Whas the Differnce between Sort by ,order by, cluster by, distribute by?  
 [Answer](https://www.youtube.com/watch?v=7U-bjIlWUO8)  
-3. Can you explain me about Hive map side join?  
+3. What is the difference between explode and lateral view?  
 4. Explain about partitioning in Hive and when do we use it?  
 5. Explain about bucketing in Hive and when do we use it?  
 6. How do you run Hive jobs in real time?  
@@ -123,7 +123,7 @@ project prunning: select only required columns
 Physical operators: Dataframe finally converted into RDD
 hence all the actual operators of RDD needs to be defined
 
-3. Physical planning Cost Based Optimization
+3. Physical planning Cost-Based Optimization
 
 Takes the optimized logical plan and use develop many physical plans and based on it decides which is the best plan  
 4. Converting into byte code  
