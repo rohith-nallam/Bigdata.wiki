@@ -42,7 +42,6 @@ to enable SMB join we have to follow below criteria
 27. How to do insert update delete in Hive?  
 * We have to enable properties in hive-site.xml or use the properties for Hive session
 * We have to do bucket the table and the file format should be ORC
-*  
 
 ## spark
 1. What is the difference between MapReduce and spark? 
@@ -140,7 +139,15 @@ and uses patern matching
 13. What is DAG?  
 14. What is RDD lineage?  
 15. What is accumulator?  
-16. What is meant by broadcast variable?   
+Python
+An accumulator is created from an initial value v by calling SparkContext.accumulator(v)..Tasks running on a cluster can then add to it using the add method or the += operator. However, they cannot read its value. Only the driver program can read the accumulator’s value, using its value method.
+If they are being updated within an operation on an RDD, their value is only updated once that RDD is computed as part of an action.
+
+16. What is meant by a broadcast variable?   
+explicitly creating broadcast variables are only beneficial when tasks across multiple stages need the same data or when caching the data in deserialized form is important.  
+The variable broadCastDictionary will be sent to each node only once. The value can be accessed by calling the method .value() on broadcast variables.  
+
+
 
 
 
