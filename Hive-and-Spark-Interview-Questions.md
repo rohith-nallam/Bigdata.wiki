@@ -44,13 +44,17 @@ to enable SMB join we have to follow below criteria
 * We have to do bucket the table and the file format should be ORC  
 28. How to transpose/pivot data in hive?  
 * [Transpose Data edureka](https://www.edureka.co/community/22888/how-to-transpose-pivot-data-in-hive)  
-29. What does to_map ,collect ,kv functions do in hive?
+
+we have to use collect list and collect set
+29. What does to_map ,collect, collect_list ,kv functions do in hive?  
+  
+
 
 ## spark
 1. What is the difference between MapReduce and spark? 
 > Apache Spark processes data in-memory while Hadoop MapReduce persists back to the disk after a map or reduce action, so Spark should outperform Hadoop MapReduce.  
 > Spark provides different types of languages and easy to write.  
-> Spark evaulates lazily which helps in better performance.  
+> Spark evaluates lazily which helps in better performance.  
 > Spark provides caching and persistence.  
 2. What is the difference between takeOrdered and sortByKey?  
 [Itversity Video](https://www.youtube.com/watch?v=KguYQvjnlG4)
@@ -80,7 +84,7 @@ if we want to decrease or increase we use repartition
 coalesce doesn't do network shuffles whereas repartition performs extensive network shuffles and takes long time to run
 coalesce creates unequal sized partitions whereas repartition performs equal sized partitions
 
-8. What is difference between RDD, Dataframe and Dataset?  
+8. What is the difference between RDD, Dataframe, and Dataset?  
 > RDD Typesafe  
 > Developer has to take of optimizations  
 > Not as good as datasets in performance  
@@ -95,7 +99,7 @@ coalesce creates unequal sized partitions whereas repartition performs equal siz
 > we cannot use .map,.filter other RDD functions on Dataset  
 > so spark came up with Datasets  
 
-> Datasets uses off head memory which are called direct buffers to store records and uses encoders instead of spark serialization .It is more memory efficient than datasets
+> Datasets uses off head memory which is called direct buffers to store records and uses encoders instead of spark serialization. It is more memory efficient than datasets
 
 9. When to select between Dataframe and Dataset?  
 > we can think Dataframe as immutable and collection of generic objects and they are not type safe when you say type safe if you use a column in dataframe which doesn't exit in the df we see the error only at run time  
@@ -131,10 +135,10 @@ hence all the actual operators of RDD needs to be defined
 Takes the optimized logical plan and use develop many physical plans and based on it decides which is the best plan  
 4. Converting into byte code  
 
-uses quasi quotes to perform the operation and do the operation efficiently 
+uses quasi-quotes to perform the operation and do the operation efficiently 
 
 The tree is scala object which is immutable 
-and uses patern matching
+and uses pattern matching
 
 
 12. What is the difference between stage and task?  
@@ -143,13 +147,12 @@ and uses patern matching
 In Spark, a DAG (Directed Acyclic Graph) of consecutive computation stages is formed. In this way, we optimize the execution plan, e.g. to minimize shuffling data around.
 14. What is RDD lineage?  
 15. What is accumulator?  
-Python
 An accumulator is created from an initial value v by calling SparkContext.accumulator(v)..Tasks running on a cluster can then add to it using the add method or the += operator. However, they cannot read its value. Only the driver program can read the accumulator’s value, using its value method.
-If they are being updated within an operation on an RDD, their value is only updated once that RDD is computed as part of an action.
-
+If they are being updated within an operation on an RDD, their value is only updated once that RDD is computed as part of an action.  
 16. What is meant by a broadcast variable?   
 explicitly creating broadcast variables are only beneficial when tasks across multiple stages need the same data or when caching the data in the deserialized form is important.  
 The variable broadCastDictionary will be sent to each node only once. The value can be accessed by calling the method .value() on broadcast variables.  
+17. Can you explain about the Spark Job execution?  
 
 
 
