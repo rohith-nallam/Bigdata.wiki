@@ -44,9 +44,9 @@ to enable SMB join we have to follow below criteria
 * We have to do bucket the table and the file format should be ORC  
 28. How to transpose/pivot data in hive?  
 * [Transpose Data edureka](https://www.edureka.co/community/22888/how-to-transpose-pivot-data-in-hive)  
-
-we have to use collect list and collect set
+we have to use collect list or collect set
 29. What does to_map ,collect, collect_list ,kv functions do in hive?  
+30. Explain about the important functions used in Hive?  
   
 
 
@@ -153,6 +153,7 @@ If they are being updated within an operation on an RDD, their value is only upd
 explicitly creating broadcast variables are only beneficial when tasks across multiple stages need the same data or when caching the data in the deserialized form is important.  
 The variable broadCastDictionary will be sent to each node only once. The value can be accessed by calling the method .value() on broadcast variables.  
 17. Can you explain about the Spark Job execution?  
+18. What is the difference between Spark session and Spark Context?  
 
 
 
