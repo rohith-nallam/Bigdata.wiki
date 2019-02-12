@@ -41,7 +41,10 @@ to enable SMB join we have to follow below criteria
 * we can't use right outer join and full outer join for map joins 
 27. How to do insert update delete in Hive?  
 * We have to enable properties in hive-site.xml or use the properties for Hive session
-* We have to do bucket the table and the file format should be ORC
+* We have to do bucket the table and the file format should be ORC  
+28. How to transpose/pivot data in hive?  
+* [Transpose Data edureka](https://www.edureka.co/community/22888/how-to-transpose-pivot-data-in-hive)  
+29. What does to_map ,collect ,kv functions do in hive?
 
 ## spark
 1. What is the difference between MapReduce and spark? 
