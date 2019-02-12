@@ -83,7 +83,8 @@ to enable SMB join we have to follow below criteria
 28. How to transpose/pivot data in the hive?  
 * [Transpose Data edureka](https://www.edureka.co/community/22888/how-to-transpose-pivot-data-in-hive)  
 we have to use collect list or collect set
-29. What does to_map ,collect, collect_list ,kv functions do in hive?  
+29. What does collect_set, collect_list functions do in hive?
+[Differences Link](https://www.analyticshut.com/big-data/hive/collect_set-and-collect_list-in-hive/)  
 30. Explain about the important functions used in Hive?  
   
 ## spark
