@@ -2,6 +2,7 @@
 Interview questions
 * [HIVE](#hive)
 * [SPARK](#spark)
+* [HDFS and Hadoop](#hdfs)  
 ## hive
 1. What is the difference between UDF,UADF,UDTF?  
 [Answer](https://www.linkedin.com/pulse/hive-functions-udfudaf-udtf-examples-gaurav-singh/)
@@ -193,6 +194,31 @@ map :It returns a new RDD by applying a function to each element of the RDD.Func
 flatMap: Similar to map, it returns a new RDD by applying a function to each element of the RDD, but output is flattened.
 Also, function in flatMap can return a list of elements (0 or more)  
 [Map vs FlatMap](https://www.linkedin.com/pulse/difference-between-map-flatmap-transformations-spark-pyspark-pandey/)
+
+##hdfs
+what is HDFS? The Hadoop Distributed File System is used for storing and retrieving big data distributed across several
+nodes within a Hadoop cluster  
+What is Namenode and data node?  
+Master node which maintains all the information of metadata of data blocks in data nodes.datanodes is where actual data is stored in the form of blocks  
+what is Hadoop?  
+Hadoop is a framework that allows you to first store Big Data in a distributed environment, so that, you can process it parallelly. There are basically two components in Hadoop: HDFS AND YARN. Hadoop is a master-slave architecture 
+what are the key advantages of Hadoop?  
+Hadoop helps to create a fault-tolerant, parallel processing, distributed systems  
+fault-tolerance  
+Fault tolerance in HDFS refers to the working strength of a system in unfavorable conditions and how that system can handle such a situation. HDFS is highly fault tolerant. It handles faults by the process of replica creation. The replica of users data is created on different machines in the HDFS cluster. So whenever if any machine in the cluster goes down, then data can be accessed from other machines in which same copy of data was created  
+HDFS also helps in horizontal scaling 
+we can access data faster due to Data locality  
+YARN  
+YARN contains resource manager and node manager  
+ResourceManager is again a master node. It receives the processing requests and then passes the parts of requests to corresponding NodeManagers accordingly, where the actual processing takes place. NodeManagers are installed on every DataNode. It is responsible for the execution of the task on every single DataNode. 
+what happens when you execute a command in HDFS?  
+ 
+
+
+
+
+
+
 
 
 
