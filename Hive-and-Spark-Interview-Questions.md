@@ -67,6 +67,7 @@ SELECT p.id,p.productname,colors.colorselection FROM default.products P LATERAL 
 21. What does Rank function do in Hive?  
 22. What is SerDe in Hive?  
 23. What is SMB Join?  
+
 A. When we have tables which are sorted and bucketed Sort merge Bucketed join 
 to enable SMB join we have to follow below criteria
 * All tables should be bucketed  
@@ -87,6 +88,7 @@ we have to use collect list or collect set
 29. What does collect_set, collect_list functions do in hive?
 [Differences Link](https://www.analyticshut.com/big-data/hive/collect_set-and-collect_list-in-hive/)  
 30. Explain about the important functions used in Hive?  
+
   
 ## spark
 1. What is the difference between MapReduce and spark? 
