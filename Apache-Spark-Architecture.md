@@ -54,7 +54,29 @@ reduce is an action where reduceByKey is a transformation
 reduce must pull the entire dataset down into a single location because it is reducing to one final value. reduceByKey on the other hand is one value for each key. And since this action can be run on each machine locally first then it can remain an RDD and have further transformations done on its dataset.
 
 val distFile = sc.textFile("data.txt")
-distFile.map(s => s.length).reduce((a, b) => a + b)
+distFile.map(s => s.length).reduce((a, b) => a + b)  
+
+**Driver Responsibilities**  
+Maintaining Info about Spark application  
+distributing work to executors  
+responding to user program or input  
+
+what is spark session?  
+Sparksession is the way spark executes user-defined manipulations across the cluster.sparksession is available as Spark  
+
+what is Dataframe in Spark?  
+DF is structured API in spark represents data in tables in rows and columns  
+
+What are the two types of transformations?
+Transformation is converting one rdd to anothe rdd by implementing a logic  
+1. Narrow transformation   - each input partition is responsible for one output partition  
+2. Wide Transformation - One input partition is responsible for multiple out parts  
+
+During wide transformation shufflings occurs where spark writes back the data to disk whereas narrow transformations occurs in-memory because of pipelining 
+
+
+
+
 
 
 
