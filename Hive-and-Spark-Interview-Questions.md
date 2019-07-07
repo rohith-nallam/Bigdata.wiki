@@ -59,6 +59,7 @@ SELECT p.id,p.productname,colors.colorselection FROM default.products P LATERAL 
 13. What is percentile function in Hive?  
 14. What is the Function to calculate median in Hive?  
 15. What is the difference between an external and internal/managed table in Hive?  
+If we create a table as an external table even we drop the table only metadata will be dropped the data will be preserved whereas for internal table the data gets stored in hive warehouse deafult location and will be data and metadata will dropped if table dropped
 16. Can you explain to me about an Hive job you developed from start to end?  
 17. Do you know what are the virtual columns in Hive?  
 18. Do you know the concept of vectorization in Hive?  
