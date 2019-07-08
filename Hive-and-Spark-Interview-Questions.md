@@ -3,6 +3,7 @@ Interview questions
 * [HIVE](#hive)
 * [SPARK](#spark)
 * [HDFS and Hadoop](#hdfs)  
+* [Sqoop](#sqoop)
 ## hive
 1. What is the difference between UDF,UADF,UDTF?  
 [Answer](https://www.linkedin.com/pulse/hive-functions-udfudaf-udtf-examples-gaurav-singh/)
@@ -215,6 +216,13 @@ YARN
 YARN contains resource manager and node manager  
 ResourceManager is again a master node. It receives the processing requests and then passes the parts of requests to corresponding NodeManagers accordingly, where the actual processing takes place. NodeManagers are installed on every DataNode. It is responsible for the execution of the task on every single DataNode. 
 what happens when you execute a command in HDFS?  
+
+##sqoop
+how do you load a table from rdbms to hdfs/hive if there is no primary table?  
+use split-by and specify the attribute
+how do you do incremental imports in hive?  
+
+  
  
 
 
