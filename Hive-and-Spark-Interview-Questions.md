@@ -220,7 +220,8 @@ what happens when you execute a command in HDFS?
 ##sqoop
 how do you load a table from rdbms to hdfs/hive if there is no primary table?  
 use split-by and specify the attribute
-how do you do incremental imports in hive?  
+how do you do incremental imports in sqoop?  
+ 
 
   
  
