@@ -3,7 +3,7 @@ Interview questions
 * [HIVE](#hive)
 * [SPARK](#spark)
 * [HDFS and Hadoop](#hdfs)  
-* [Sqoop](#sqoop)
+* [SQOOP](#sqoop)
 ## hive
 1. What is the difference between UDF,UADF,UDTF?  
 [Answer](https://www.linkedin.com/pulse/hive-functions-udfudaf-udtf-examples-gaurav-singh/)
