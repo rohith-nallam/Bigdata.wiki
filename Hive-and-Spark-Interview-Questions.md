@@ -199,7 +199,7 @@ flatMap: Similar to map, it returns a new RDD by applying a function to each ele
 Also, function in flatMap can return a list of elements (0 or more)  
 [Map vs FlatMap](https://www.linkedin.com/pulse/difference-between-map-flatmap-transformations-spark-pyspark-pandey/)
 
-##hdfs
+## hdfs
 what is HDFS? The Hadoop Distributed File System is used for storing and retrieving big data distributed across several
 nodes within a Hadoop cluster  
 What is Namenode and data node?  
@@ -217,30 +217,15 @@ YARN contains resource manager and node manager
 ResourceManager is again a master node. It receives the processing requests and then passes the parts of requests to corresponding NodeManagers accordingly, where the actual processing takes place. NodeManagers are installed on every DataNode. It is responsible for the execution of the task on every single DataNode. 
 what happens when you execute a command in HDFS?  
 
-##sqoop
-how do you load a table from rdbms to hdfs/hive if there is no primary table?  
+## sqoop
+how do you load a table from RDBMS to hdfs/hive if there is no primary table?  
 use split-by and specify the attribute
 how do you do incremental imports in sqoop?  
- 
-
-  
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
+how do you set the --num-mappers or number of mappers in sqoop?  
+1.Database type.
+2.Hardware that is used for your database server.
+Impact to other requests that your database needs to serve.
+how many reducers operations in sqoop?  
+zero.sqoop is map only  
+3.Good source for sqoop interview questions?  
+[sqoop questions](http://hadooptutorial.info/sqoop-interview-questions-and-answers-for-experienced/#7_What_if_my_MySQL_server_is_running_on_MachineA_and_Sqoop_is_running_on_MachineB_for_the_above_question)
