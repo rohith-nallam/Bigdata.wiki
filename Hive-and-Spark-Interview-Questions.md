@@ -189,6 +189,7 @@ explicitly creating broadcast variables are only beneficial when tasks across mu
 The variable broadCastDictionary will be sent to each node only once. The value can be accessed by calling the method .value() on broadcast variables.  
 17. Can you explain about the Spark Job execution?  
 
+
 18. What is the difference between Spark session and Spark Context?   
 In spark 1.x we need to create separate import to access hive,sql contexts and sparkcontext is the single entry for the driver to connect to cluster whereas in spark 2.x multiple users can connect to sparkcontext through spark session which comes with hive support and we can create our own local temp views per session.  
 19. What is the difference between groupByKey and reduceByKey?  
@@ -197,7 +198,10 @@ In reducebykey we have internal combiner which does the aggregation for each par
 map :It returns a new RDD by applying a function to each element of the RDD.Function in map can return only one item.  
 flatMap: Similar to map, it returns a new RDD by applying a function to each element of the RDD, but output is flattened.
 Also, function in flatMap can return a list of elements (0 or more)  
-[Map vs FlatMap](https://www.linkedin.com/pulse/difference-between-map-flatmap-transformations-spark-pyspark-pandey/)
+[Map vs FlatMap](https://www.linkedin.com/pulse/difference-between-map-flatmap-transformations-spark-pyspark-pandey/)  
+21. What is the difference between Impala and Hive?  
+  
+
 
 ## hdfs
 what is HDFS? The Hadoop Distributed File System is used for storing and retrieving big data distributed across several
