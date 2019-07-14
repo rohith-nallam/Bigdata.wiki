@@ -90,6 +90,11 @@ we have to use collect list or collect set
 29. What does collect_set, collect_list functions do in hive?
 [Differences Link](https://www.analyticshut.com/big-data/hive/collect_set-and-collect_list-in-hive/)  
 30. Explain about the important functions used in Hive?  
+31. How to combine results two tables in Hive?  
+Using union in Hive  
+32. Can we alter data type and rename a column in Hive?  
+alter table table_name change old_col_name new_col_name new_col_type;  
+
 
   
 ## spark
@@ -226,10 +231,10 @@ how do you load a table from RDBMS to hdfs/hive if there is no primary table?
 use split-by and specify the attribute
 how do you do incremental imports in sqoop?  
 how do you set the --num-mappers or number of mappers in sqoop?  
-1.Database type.
-2.Hardware that is used for your database server.
+1. Database type.
+2. Hardware that is used for your database server.
 Impact to other requests that your database needs to serve.
 how many reducers operations in sqoop?  
 zero.sqoop is map only  
-3.Good source for sqoop interview questions?  
+3. Good source for sqoop interview questions?  
 [sqoop questions](http://hadooptutorial.info/sqoop-interview-questions-and-answers-for-experienced/#7_What_if_my_MySQL_server_is_running_on_MachineA_and_Sqoop_is_running_on_MachineB_for_the_above_question)
