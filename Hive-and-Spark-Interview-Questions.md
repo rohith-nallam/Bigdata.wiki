@@ -225,6 +225,9 @@ YARN
 YARN contains resource manager and node manager  
 ResourceManager is again a master node. It receives the processing requests and then passes the parts of requests to corresponding NodeManagers accordingly, where the actual processing takes place. NodeManagers are installed on every DataNode. It is responsible for the execution of the task on every single DataNode. 
 what happens when you execute a command in HDFS?  
+How do you read parquet and avro file formats?  
+parquet-tools  
+
 
 ## sqoop
 how do you load a table from RDBMS to hdfs/hive if there is no primary table?  
