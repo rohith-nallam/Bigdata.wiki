@@ -12,6 +12,8 @@ Interview questions
 Order by doesn't work properly with large datasets  
 Sort By doesn't ensure proper ordering of data
 cluster By also doesn't ensure prospering ordering of data  
+
+order by causes all the data to single reducer whereas sort by causes same data to got ot multiple reducers causing irregular soritng to ensure all the data 
 we need to use sort by with cluster by or just only distribute by  
 3. What is explode and lateral view?  
 Explode function displays each element of collection data type as single row.
