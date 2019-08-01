@@ -96,6 +96,8 @@ we have to use collect list or collect set
 Using union in Hive  
 32. Can we alter data type and rename a column in Hive?  
 alter table table_name change old_col_name new_col_name new_col_type;  
+33. How do you pass multiple parameters in Hive?  
+https://stackoverflow.com/questions/46654725/how-to-pass-multiple-parameter-in-hive-script
 
 
   
@@ -207,6 +209,15 @@ flatMap: Similar to map, it returns a new RDD by applying a function to each ele
 Also, function in flatMap can return a list of elements (0 or more)  
 [Map vs FlatMap](https://www.linkedin.com/pulse/difference-between-map-flatmap-transformations-spark-pyspark-pandey/)  
 21. What is the difference between Impala and Hive?  
+22. How do you handle schema mismatches in Spark?  
+Just use DROPMALFORMED and follow the log. If malformed records are present there are dumped to the log, up to the limit set by maxMalformedLogPerPartition option.  
+
+`spark.read.format("csv")`
+  `.schema(schema)`
+  `.option("header", false)`
+  `.option("mode", "DROPMALFORMED")`
+  `.option("maxMalformedLogPerPartition", 128)`
+  `.load(inputCsvPath`)
   
 
 
