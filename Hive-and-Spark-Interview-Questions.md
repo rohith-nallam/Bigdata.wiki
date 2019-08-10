@@ -217,7 +217,8 @@ Just use DROPMALFORMED and follow the log. If malformed records are present ther
   `.option("header", false)`
   `.option("mode", "DROPMALFORMED")`
   `.option("maxMalformedLogPerPartition", 128)`
-  `.load(inputCsvPath`)
+  `.load(inputCsvPath`)  
+23. What is the differnce between Broadcast and cache in spark?  
   
 
 
